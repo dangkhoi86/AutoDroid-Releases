@@ -1,0 +1,7 @@
+{
+    "versionCode": 21,
+    "versionName": "2.2.0",
+    "apkUrl": "https://raw.githubusercontent.com/dangkhoi86/AutoDroid-Releases/release/AutoDroid.apk",
+    "sha256": "f934f39e4ffbbce8d601531d2ecfb5091a7d97b58c31274885313cab1429c0d6",
+    "notes": "AutoDroid v2.2.0:\n• Chọn GIỜ kiểu bong bóng: 24 viên giờ + 12 viên phút, mở nổi ngay tại chỗ, bấm là xong — thay hộp chọn giờ mặc định của Android\n• Áp dụng cho: giờ bắt đầu/kết thúc của lịch âm thanh, giờ hẹn của lệnh HTTP và giờ hẹn của macro\n• Giữ nguyên: chọn ngày kiểu bong bóng, lịch \"chạy một lần vào ngày cụ thể\"\n• Đã sửa lỗi báo flags khi bấm Cập nhật (từ 2.1.1)"
+}
